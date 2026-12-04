@@ -1,0 +1,9 @@
+{
+  "useAcrylicInTabRow": true,
+  "profiles": {
+    "defaults": {
+      "useAcrylic": true,
+      "opacity": 72
+    }
+  }
+}

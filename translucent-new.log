@@ -1,0 +1,930 @@
+[23:08:49.200 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[23:08:49.444 INFO] Live wallpaper captured: host=0x263968 class=WorkerW method=PrintWindow
+[23:08:49.479 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[23:08:49.483 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:08:49.498 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:08:49.513 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:08:49.522 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:10:13.437 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[23:10:17.666 INFO] Paused: detaching panes and restoring target opacity.
+[23:55:36.141 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[23:55:36.351 INFO] Live wallpaper captured: host=0x263968 class=WorkerW method=PrintWindow
+[23:55:36.381 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[23:55:36.385 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:55:36.401 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[23:55:58.157 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:56:05.640 INFO] Attached ProcessHacker.exe [ProcessHacker] mode=behind(light)
+[23:56:10.615 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=true).
+[23:56:10.844 INFO] Live wallpaper captured: host=0x263968 class=WorkerW method=PrintWindow
+[23:56:10.861 INFO] Attached ProcessHacker.exe [ProcessHacker] mode=behind(light)
+[23:56:10.866 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:56:10.887 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[23:56:10.904 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[23:56:17.406 INFO] Attached ProcessHacker.exe [ProcessHacker] mode=behind(light)
+[00:00:20.910 INFO] Detected config.yaml change; reloading.
+[00:00:20.927 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:00:20.944 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:00:20.959 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:00:22.912 INFO] Detected config.yaml change; reloading.
+[00:00:22.925 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:00:22.946 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:00:22.963 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:01:47.605 INFO] Using static wallpaper: C:\Windows\system32\OEM\Wallpaper.jpg
+[00:11:09.288 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:11:20.104 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[00:11:20.310 INFO] Live wallpaper captured: host=0x263968 class=WorkerW method=PrintWindow
+[00:11:20.342 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:11:20.346 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:11:20.360 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:11:32.290 WARN] Skipping elevated window Taskmgr.exe (pid=22368). Run 启动(管理员).cmd to manage elevated apps.
+[00:11:42.880 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:11:44.141 INFO] Attached MuMuNxMain.exe [Qt5156QWindowIcon] mode=dwm_shared
+[00:11:52.158 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:13:29.206 WARN] Skipping elevated window Taskmgr.exe (pid=21660). Run 启动(管理员).cmd to manage elevated apps.
+[00:13:37.895 INFO] Paused: detaching panes and restoring target opacity.
+[00:13:43.654 INFO] Resumed: attaching panes.
+[00:13:43.668 INFO] Attached MuMuNxMain.exe [Qt5156QWindowIcon] mode=dwm_shared
+[00:13:43.689 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:13:43.702 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:14:00.130 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:14:04.711 INFO] Paused: detaching panes and restoring target opacity.
+[00:14:09.260 INFO] Resumed: attaching panes.
+[00:14:09.266 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:14:09.286 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:14:09.300 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:14:20.922 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:14:22.835 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:14:47.137 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[00:18:56.226 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[00:20:38.792 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[00:21:20.574 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[00:21:21.330 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[00:22:06.091 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[00:22:18.535 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:22:19.872 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:22:39.106 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:22:40.910 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:24:06.175 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:24:07.645 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:24:13.946 INFO] Attached ProcessHacker.exe [ProcessHacker] mode=behind(light)
+[00:24:21.743 INFO] Attached ProcessHacker.exe [#32770] mode=behind(light)
+[00:24:26.710 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:24:28.883 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:24:39.616 INFO] Paused: detaching panes and restoring target opacity.
+[00:29:04.486 INFO] Detected config.yaml change; reloading.
+[00:29:06.487 INFO] Detected config.yaml change; reloading.
+[00:31:33.516 INFO] Using static wallpaper: C:\Windows\system32\OEM\Wallpaper.jpg
+[00:37:11.291 INFO] Resumed: attaching panes.
+[00:37:11.314 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:37:11.318 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:37:11.332 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:37:15.484 INFO] Attached ProcessHacker.exe [ProcessHacker] mode=behind(light)
+[00:37:22.384 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:37:52.015 INFO] Attached lumashot_recording_worker.exe [#32770] mode=dwm_shared
+[00:38:16.094 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:38:23.904 INFO] Attached explorer.exe [Microsoft.UI.Content.PopupWindowSiteBridge] mode=dwm_shared
+[00:38:23.918 INFO] Attached explorer.exe [Microsoft.UI.Content.PopupWindowSiteBridge] mode=dwm_shared
+[00:38:26.399 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[00:39:16.409 INFO] Paused: detaching panes and restoring target opacity.
+[00:39:19.241 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[00:39:19.459 INFO] Live wallpaper captured: host=0x263968 class=WorkerW method=PrintWindow
+[00:39:19.492 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:39:19.496 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:39:19.512 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:39:23.765 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:39:25.773 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:39:39.943 INFO] Paused: detaching panes and restoring target opacity.
+[00:39:47.150 INFO] Resumed: attaching panes.
+[00:39:47.164 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:39:47.188 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:39:47.194 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:39:47.208 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:40:01.870 INFO] Paused: detaching panes and restoring target opacity.
+[00:40:02.430 INFO] Resumed: attaching panes.
+[00:40:02.453 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:40:02.457 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:40:02.471 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:40:03.149 INFO] Paused: detaching panes and restoring target opacity.
+[00:40:03.828 INFO] Resumed: attaching panes.
+[00:40:03.849 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:40:03.855 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:40:03.871 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:40:04.600 INFO] Paused: detaching panes and restoring target opacity.
+[00:40:05.569 INFO] Resumed: attaching panes.
+[00:40:05.592 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:40:05.597 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:40:05.610 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:40:07.976 INFO] Paused: detaching panes and restoring target opacity.
+[00:40:10.425 INFO] Resumed: attaching panes.
+[00:40:10.445 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[00:40:10.450 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:40:10.466 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:40:36.294 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:40:40.852 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=behind(light)
+[00:40:43.582 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:44:39.535 INFO] Paused: detaching panes and restoring target opacity.
+[00:44:52.569 INFO] Resumed: attaching panes.
+[00:44:52.596 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[00:44:52.640 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:45:08.619 INFO] Paused: detaching panes and restoring target opacity.
+[00:51:11.525 INFO] Detected config.yaml change; reloading.
+[01:00:28.104 INFO] Using static wallpaper: C:\Windows\system32\OEM\Wallpaper.jpg
+[23:30:18.157 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[23:30:18.370 INFO] Live wallpaper captured: host=0x67604 class=WorkerW method=PrintWindow
+[23:30:18.400 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[23:30:18.404 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:30:18.427 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[23:30:28.765 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[23:30:28.768 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:30:28.778 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[23:30:55.075 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[23:31:56.167 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[23:33:05.092 INFO] Attached ProcessHacker.exe [ProcessHacker] mode=behind(light)
+[23:33:19.035 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:33:28.591 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:33:48.960 WARN] Skipping elevated window Taskmgr.exe (pid=40312). Run 启动(管理员).cmd to manage elevated apps.
+[23:34:33.069 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:35:40.437 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:35:51.832 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:35:52.794 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:36:04.477 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[23:37:11.422 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[23:37:36.156 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=behind(light)
+[23:41:16.327 WARN] Skipping elevated window Taskmgr.exe (pid=34332). Run 启动(管理员).cmd to manage elevated apps.
+[23:41:23.489 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[23:42:07.042 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[23:45:56.020 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[23:45:57.430 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=behind(light)
+[23:46:09.443 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[23:49:22.776 WARN] Skipping elevated window Taskmgr.exe (pid=46368). Run 启动(管理员).cmd to manage elevated apps.
+[23:57:58.135 INFO] Attached POWERPNT.EXE [PPTFrameClass] mode=behind(light)
+[23:58:10.621 INFO] Attached POWERPNT.EXE [PPTFrameClass] mode=behind(light)
+[23:58:54.931 INFO] Attached POWERPNT.EXE [PPTFrameClass] mode=behind(light)
+[00:19:28.921 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[00:19:41.674 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[17:39:15.788 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[17:39:15.995 INFO] Live wallpaper captured: host=0x198838 class=WorkerW method=PrintWindow
+[17:39:16.046 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[17:39:16.089 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[17:39:16.129 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[17:39:16.162 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[17:39:33.252 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared
+[17:39:54.895 INFO] Attached Bandizip.exe [BandizipClass] mode=dwm_shared
+[17:40:06.640 INFO] Attached Bandizip.exe [#32770] mode=behind(light)
+[17:40:08.176 INFO] Attached explorer.exe [OperationStatusWindow] mode=dwm_shared
+[17:40:18.796 INFO] Attached devenv.exe [HwndWrapper[DefaultDomain;;bb26e658-290a-4b38-9441-b428f40192ba]] mode=dwm_shared
+[17:40:24.713 INFO] Attached HospitalSystem.exe [WindowsForms10.Window.8.app.0.141b42a_r12_ad1] mode=behind(light)
+[17:40:26.115 INFO] Attached HospitalSystem.exe [WindowsForms10.Window.8.app.0.141b42a_r12_ad1] mode=behind(light)
+[17:40:27.119 INFO] Attached HospitalSystem.exe [WindowsForms10.Window.8.app.0.141b42a_r12_ad1] mode=behind(light)
+[17:40:27.121 WARN] SetLayeredWindowAttributes failed for HospitalSystem.exe err=1400
+[21:40:28.539 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[21:40:41.994 INFO] Attached quark.exe [Chrome_WidgetWin_1] mode=behind(light)
+[21:41:16.537 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[21:42:12.083 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[21:42:49.701 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[21:43:48.876 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=behind(light)
+[21:43:53.587 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=behind(light)
+[21:43:54.834 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=behind(light)
+[21:44:55.954 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[21:45:02.128 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[21:55:41.774 INFO] Attached Antigravity-x64.exe [#32770] mode=behind(light)
+[21:55:41.804 INFO] Attached Antigravity-x64.exe [#32770] mode=dwm_shared
+[21:55:59.165 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[21:56:00.937 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[21:58:10.995 INFO] Attached POWERPNT.EXE [PPTFrameClass] mode=behind(light)
+[21:58:33.250 INFO] Attached POWERPNT.EXE [PPTFrameClass] mode=behind(light)
+[21:59:23.249 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[22:00:36.163 INFO] Attached POWERPNT.EXE [PPTFrameClass] mode=behind(light)
+[22:00:50.151 INFO] Attached POWERPNT.EXE [PPTFrameClass] mode=behind(light)
+[22:01:37.037 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[22:03:12.118 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[22:07:23.834 INFO] Attached POWERPNT.EXE [PPTFrameClass] mode=behind(light)
+[22:07:56.526 INFO] Attached Trae CN.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[22:07:56.858 INFO] Attached Trae CN.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[22:10:41.051 INFO] Attached WINWORD.EXE [OpusApp] mode=dwm_shared
+[22:11:01.722 INFO] Attached POWERPNT.EXE [PPTFrameClass] mode=behind(light)
+[22:11:29.587 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[22:11:38.575 INFO] Attached Antigravity.exe [#32770] mode=dwm_shared
+[22:11:56.896 INFO] Attached Antigravity.exe [#32770] mode=dwm_shared
+[22:13:21.389 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[22:13:41.107 INFO] Attached explorer.exe [OperationStatusWindow] mode=behind(light)
+[22:13:47.100 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[22:15:56.030 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[22:15:59.069 INFO] Attached Bandizip.exe [BandizipClass] mode=behind(light)
+[22:16:00.947 INFO] Attached Bandizip.exe [#32770] mode=behind(light)
+[22:36:09.767 INFO] Attached devenv.exe [HwndWrapper[DefaultDomain;;07635dde-a583-425f-bfd4-3413f4f43a59]] mode=dwm_shared
+[22:36:21.417 INFO] Attached Ssms.exe [HwndWrapper[DefaultDomain;;7743e938-9911-463a-9b7e-3e3bfe478bda]] mode=dwm_shared
+[22:36:22.467 INFO] Attached Ssms.exe [WindowsForms10.Window.8.app.0.3e2c690_r22_ad1] mode=behind(light)
+[22:36:52.892 INFO] Attached HospitalSystemSimple.exe [WindowsForms10.Window.8.app.0.141b42a_r12_ad1] mode=behind(light)
+[22:37:01.174 INFO] Attached HospitalSystemSimple.exe [#32770] mode=behind(light)
+[22:37:02.774 INFO] Attached HospitalSystemSimple.exe [#32770] mode=dwm_shared
+[22:37:04.154 INFO] Attached HospitalSystemSimple.exe [#32770] mode=behind(light)
+[22:37:05.537 INFO] Attached HospitalSystemSimple.exe [#32770] mode=dwm_shared
+[22:37:06.550 INFO] Attached HospitalSystemSimple.exe [#32770] mode=dwm_shared
+[22:37:07.480 INFO] Attached HospitalSystemSimple.exe [#32770] mode=dwm_shared
+[22:37:08.283 INFO] Attached HospitalSystemSimple.exe [#32770] mode=dwm_shared
+[22:38:06.733 INFO] Attached HospitalSystemSimple.exe [WindowsForms10.Window.8.app.0.141b42a_r12_ad1] mode=behind(light)
+[22:38:24.323 INFO] Attached HospitalSystemSimple.exe [#32770] mode=dwm_shared
+[22:38:28.366 INFO] Attached HospitalSystemSimple.exe [#32770] mode=dwm_shared
+[22:38:36.147 INFO] Attached HospitalSystemSimple.exe [#32770] mode=dwm_shared
+[22:38:42.091 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[22:38:44.375 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[22:39:12.171 INFO] Attached HospitalSystemSimple.exe [WindowsForms10.Window.8.app.0.141b42a_r12_ad1] mode=behind(light)
+[22:39:12.171 WARN] SetLayeredWindowAttributes failed for HospitalSystemSimple.exe err=1400
+[22:40:09.084 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[00:02:25.406 INFO] Attached explorer.exe [#32770] mode=behind(light)
+[19:02:53.217 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[19:02:53.420 INFO] Live wallpaper captured: host=0x197088 class=WorkerW method=PrintWindow
+[19:02:53.441 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:02:53.471 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:03:56.457 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:03:58.593 INFO] Attached launcher.exe [#32770] mode=behind(light)
+[19:04:17.828 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:04:20.731 INFO] Attached wallpaperui.exe [WPEUI] mode=dwm_shared
+[19:06:16.435 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:06:33.449 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:07:14.385 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[19:07:41.876 INFO] Attached msedge.exe [#32770] mode=dwm_shared
+[19:07:46.767 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:07:57.402 INFO] Attached explorer.exe [#32770] mode=behind(light)
+[19:08:04.550 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:08:31.050 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:08:34.917 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:09:03.109 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:09:03.200 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:09:05.219 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:09:10.112 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:09:11.855 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:09:11.932 INFO] Attached steamwebhelper.exe [SDL_app] mode=dwm_shared
+[19:09:15.784 INFO] Attached wallpaperui.exe [WPEUI] mode=dwm_shared
+[19:09:16.819 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:09:26.319 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:09:45.726 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:09:56.498 INFO] Attached wallpaperui.exe [WPEUI] mode=dwm_shared
+[19:32:30.820 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[19:32:36.662 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[19:32:43.385 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared
+[19:32:47.405 INFO] Attached Weixin.exe [#32770] mode=dwm_shared
+[19:32:51.985 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:33:05.165 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:33:37.262 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:33:41.760 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:34:01.777 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:34:06.116 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:34:12.432 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:35:02.543 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[19:35:47.506 INFO] Attached Everything.exe [EVERYTHING] mode=behind(light)
+[19:35:56.673 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:36:20.217 INFO] Attached SnowLeopard Vision.exe [wailsWindow] mode=behind(light)
+[19:38:21.548 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:39:56.661 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:40:37.934 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:41:52.487 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:42:22.697 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:42:48.516 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared
+[19:42:51.380 INFO] Attached explorer.exe [#32770] mode=behind(light)
+[19:42:56.640 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:43:07.648 INFO] Attached SnowLeopard Vision.exe [wailsWindow] mode=behind(light)
+[19:43:45.765 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:44:15.710 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:45:08.562 INFO] Attached bilidown.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[19:45:23.166 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[19:45:42.932 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[19:46:22.221 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[19:46:54.336 INFO] Attached bilidown.exe [#32770] mode=dwm_shared
+[19:47:14.860 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:47:30.015 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:47:51.118 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared
+[19:48:14.216 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[19:48:29.845 INFO] Attached Photos.exe [WinUIDesktopWin32WindowClass] mode=dwm_shared
+[19:48:40.021 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[19:48:57.100 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=behind(light)
+[19:49:58.401 INFO] Attached Antigravity.exe [#32770] mode=dwm_shared
+[19:53:10.150 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[19:53:11.901 INFO] Attached chrome.exe [Chrome_WidgetWin_1] mode=behind(light)
+[19:59:35.184 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared
+[20:00:15.839 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[20:00:27.655 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[20:00:27.660 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[20:00:27.679 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[20:00:27.699 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[20:00:27.719 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[20:00:27.736 INFO] Attached explorer.exe [#32770] mode=behind(light)
+[21:26:33.789 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[21:26:36.477 INFO] Live wallpaper captured: host=0x461310 class=WPEVideoWallpaper method=BitBlt
+[21:26:36.685 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[21:26:36.690 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[21:26:36.710 INFO] Attached krita.exe [Qt5157QWindowIcon] mode=dwm_shared
+[21:26:36.730 INFO] Attached ChatGPT.exe [Chrome_WidgetWin_1] mode=behind(light)
+[21:26:36.754 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[21:26:47.665 INFO] Attached krita.exe [Qt5157QWindowIcon] mode=dwm_shared
+[21:26:47.687 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[21:26:47.693 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[21:26:47.710 INFO] Attached ChatGPT.exe [Chrome_WidgetWin_1] mode=behind(light)
+[21:26:47.734 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[21:26:50.369 INFO] Paused: detaching panes and restoring target opacity.
+[21:41:35.368 INFO] Resumed: attaching panes.
+[21:41:36.484 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[21:41:39.995 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[21:41:52.730 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[21:41:59.480 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=behind(light)
+[21:42:09.481 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[21:42:16.688 INFO] Paused: detaching panes and restoring target opacity.
+[21:48:00.243 INFO] Detected config.yaml change; reloading.
+[21:48:00.244 WARN] Config: Line 26: unknown keying key 'light_low'
+[21:48:00.245 WARN] Config: Line 27: unknown keying key 'light_high'
+[21:48:00.245 WARN] Config: Line 30: unknown keying key 'focused_light_bg_opacity'
+[21:48:00.245 WARN] Config: Line 33: unknown keying key 'unfocused_light_bg_opacity'
+[21:48:00.245 WARN] Config: Line 51: unknown default.focused key 'light_glass_color'
+[21:48:00.245 WARN] Config: Line 55: unknown default.focused key 'light_bg_opacity'
+[21:48:00.246 WARN] Config: Line 61: unknown default.unfocused key 'light_glass_color'
+[21:48:00.246 WARN] Config: Line 65: unknown default.unfocused key 'light_bg_opacity'
+[21:48:02.250 INFO] Detected config.yaml change; reloading.
+[21:48:02.250 WARN] Config: Line 26: unknown keying key 'light_low'
+[21:48:02.250 WARN] Config: Line 27: unknown keying key 'light_high'
+[21:48:02.251 WARN] Config: Line 30: unknown keying key 'focused_light_bg_opacity'
+[21:48:02.251 WARN] Config: Line 33: unknown keying key 'unfocused_light_bg_opacity'
+[21:48:02.251 WARN] Config: Line 51: unknown default.focused key 'light_glass_color'
+[21:48:02.251 WARN] Config: Line 55: unknown default.focused key 'light_bg_opacity'
+[21:48:02.252 WARN] Config: Line 61: unknown default.unfocused key 'light_glass_color'
+[21:48:02.252 WARN] Config: Line 65: unknown default.unfocused key 'light_bg_opacity'
+[23:28:39.826 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[23:28:40.013 INFO] Live wallpaper captured: host=0x3870280 class=WPEVideoWallpaper method=BitBlt
+[23:28:40.055 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[23:28:40.059 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:28:42.594 WARN] Config: Line 26: unknown keying key 'light_low'
+[23:28:42.594 WARN] Config: Line 27: unknown keying key 'light_high'
+[23:28:42.595 WARN] Config: Line 30: unknown keying key 'focused_light_bg_opacity'
+[23:28:42.595 WARN] Config: Line 33: unknown keying key 'unfocused_light_bg_opacity'
+[23:28:42.595 WARN] Config: Line 51: unknown default.focused key 'light_glass_color'
+[23:28:42.595 WARN] Config: Line 55: unknown default.focused key 'light_bg_opacity'
+[23:28:42.596 WARN] Config: Line 61: unknown default.unfocused key 'light_glass_color'
+[23:28:42.596 WARN] Config: Line 65: unknown default.unfocused key 'light_bg_opacity'
+[23:28:42.621 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[23:28:42.624 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:28:45.570 WARN] Config: Line 26: unknown keying key 'light_low'
+[23:28:45.571 WARN] Config: Line 27: unknown keying key 'light_high'
+[23:28:45.571 WARN] Config: Line 30: unknown keying key 'focused_light_bg_opacity'
+[23:28:45.571 WARN] Config: Line 33: unknown keying key 'unfocused_light_bg_opacity'
+[23:28:45.571 WARN] Config: Line 51: unknown default.focused key 'light_glass_color'
+[23:28:45.571 WARN] Config: Line 55: unknown default.focused key 'light_bg_opacity'
+[23:28:45.572 WARN] Config: Line 61: unknown default.unfocused key 'light_glass_color'
+[23:28:45.572 WARN] Config: Line 65: unknown default.unfocused key 'light_bg_opacity'
+[23:28:45.600 INFO] Attached explorer.exe [CabinetWClass] mode=behind(light)
+[23:28:45.604 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared
+[23:28:54.369 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=behind(light)
+[23:29:30.679 INFO] Recovered 1 stale window(s) from journal.
+[23:29:30.726 WARN] SetLayeredWindowAttributes failed for explorer.exe err=87
+[23:29:37.081 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[23:29:37.258 INFO] Live wallpaper captured: host=0x3870280 class=WPEVideoWallpaper method=BitBlt
+[23:29:37.286 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:29:37.289 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:29:38.659 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:29:38.663 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:30:14.200 INFO] Paused: detaching panes and restoring target opacity.
+[23:30:15.368 INFO] Resumed: attaching panes.
+[23:30:15.393 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:30:15.397 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:30:15.868 INFO] Paused: detaching panes and restoring target opacity.
+[23:30:16.773 INFO] Resumed: attaching panes.
+[23:30:16.795 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:30:16.799 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:30:57.081 INFO] Attached TranslucentWindowsNew-Setup.exe [#32770] mode=dwm_shared(light)
+[23:31:25.950 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[23:31:43.711 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[23:32:21.740 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:33:01.099 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:33:01.115 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:33:01.119 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:33:08.028 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:33:08.045 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:33:08.048 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:33:08.691 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:33:08.708 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:33:08.713 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:33:09.223 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:33:09.239 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:33:09.243 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:33:09.566 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:33:09.586 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:33:09.590 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:33:17.323 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:33:17.342 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:33:17.346 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:33:38.211 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:33:38.228 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:33:38.232 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:33:39.031 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:33:39.052 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:33:39.057 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:34:19.077 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:34:20.315 INFO] Theme switched for msedge.exe -> dark
+[23:34:31.366 INFO] Detected config.yaml change; reloading.
+[23:34:31.390 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:34:31.396 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:34:31.409 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:34:31.430 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:34:33.364 INFO] Detected config.yaml change; reloading.
+[23:34:33.388 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:34:33.407 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:34:33.413 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:34:33.425 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:34:34.368 INFO] Detected config.yaml change; reloading.
+[23:34:34.395 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:34:34.415 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:34:34.442 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:34:34.463 INFO] Attached Weixin.exe [Qt51514QWindowIcon] mode=dwm_shared(light)
+[23:34:48.972 INFO] Theme switched for msedge.exe -> light
+[23:37:20.048 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:37:22.981 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:37:26.635 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:37:32.679 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:38:16.657 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:38:35.323 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:38:37.729 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:38:39.870 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:38:59.409 INFO] Detected config.yaml change; reloading.
+[23:38:59.410 WARN] Config: Line 23: invalid keying.theme 'system'
+[23:38:59.432 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:39:00.402 INFO] Detected config.yaml change; reloading.
+[23:39:00.403 WARN] Config: Line 23: invalid keying.theme 'system'
+[23:39:00.422 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:39:59.509 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:46:27.416 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[23:46:27.605 INFO] Live wallpaper captured: host=0x3870280 class=WPEVideoWallpaper method=BitBlt
+[23:46:27.621 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:46:27.625 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:46:32.188 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:46:32.192 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:46:32.948 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:46:32.952 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:46:33.793 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[23:46:33.796 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[23:46:36.755 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:46:36.759 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:46:42.118 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[23:46:42.122 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:47:49.792 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:48:45.704 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[23:49:02.287 INFO] Paused: detaching panes and restoring target opacity.
+[23:51:24.708 INFO] Detected config.yaml change; reloading.
+[00:00:37.454 INFO] Resumed: attaching panes.
+[00:00:37.461 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[00:00:37.465 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[00:00:37.466 WARN] Skipping elevated window cmd.exe (pid=20924). Run 启动(管理员).cmd to manage elevated apps.
+[00:00:37.468 INFO] Attached MuMuNxDevice.exe [Qt5156QWindowIcon] mode=dwm_shared(light)
+[00:00:37.473 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[00:00:37.478 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[09:09:00.519 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[09:09:00.720 INFO] Live wallpaper captured: host=0x657636 class=WPEVideoWallpaper method=BitBlt
+[09:09:00.725 WARN] Skipping elevated window cmd.exe (pid=42352). Run 启动(管理员).cmd to manage elevated apps.
+[09:09:00.750 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[09:09:00.757 INFO] Attached MuMuNxDevice.exe [Qt5156QWindowIcon] mode=dwm_shared(light)
+[09:09:00.763 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[09:09:30.582 INFO] Attached WindowsTerminal.exe [CASCADIA_HOSTING_WINDOW_CLASS] mode=dwm_shared(light)
+[09:09:32.096 WARN] Skipping elevated window cmd.exe (pid=15632). Run 启动(管理员).cmd to manage elevated apps.
+[09:09:59.565 INFO] Paused: detaching panes and restoring target opacity.
+[12:51:53.933 INFO] Resumed: attaching panes.
+[12:51:53.939 INFO] Attached Antigravity-x64.exe [#32770] mode=dwm_shared(light)
+[12:52:02.666 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[12:52:07.205 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[12:52:13.034 INFO] Paused: detaching panes and restoring target opacity.
+[13:21:16.911 INFO] Detected config.yaml change; reloading.
+[13:36:33.547 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[13:36:33.738 INFO] Live wallpaper captured: host=0x657636 class=WPEVideoWallpaper method=BitBlt
+[13:36:33.762 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[13:36:33.765 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[13:36:54.306 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[13:36:54.310 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[13:36:56.543 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[13:36:56.546 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[13:37:11.995 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[13:37:11.998 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:22:36.261 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[14:22:36.447 INFO] Live wallpaper captured: host=0x657636 class=WPEVideoWallpaper method=BitBlt
+[14:22:36.494 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[14:22:36.510 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:24:10.221 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:24:19.027 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:24:20.099 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:24:20.633 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:25:14.814 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:25:17.319 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:25:18.726 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:25:19.909 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[14:25:21.796 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:25:23.296 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[14:25:25.070 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:25:40.854 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:25:41.615 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:25:41.762 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:25:51.893 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:26:02.334 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:26:03.137 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:27:04.635 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[14:28:36.627 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:29:12.882 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[14:29:15.639 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[14:29:33.634 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[14:43:18.554 INFO] Detected config.yaml change; reloading.
+[14:43:18.554 WARN] Config: Line 43: unknown wallpaper key 'brightness'
+[14:43:18.563 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[15:21:22.773 INFO] Attached ToDesk.exe [H-SMILE-FRAME] mode=dwm_shared(light)
+[17:07:29.683 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[17:07:29.870 INFO] Live wallpaper captured: host=0x657636 class=WPEVideoWallpaper method=BitBlt
+[17:07:29.887 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[17:07:29.893 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[17:07:39.367 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[17:07:39.371 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[17:08:08.321 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[17:08:08.324 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[17:09:05.723 INFO] Attached Antigravity.exe [#32770] mode=dwm_shared(light)
+[17:09:34.257 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[17:10:20.999 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[17:10:23.262 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[17:11:22.453 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[17:12:54.238 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(dark)
+[17:12:59.250 INFO] Theme switched for ApplicationFrameHost.exe -> light
+[17:13:11.242 INFO] Theme switched for ApplicationFrameHost.exe -> dark
+[17:13:34.952 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[17:13:44.995 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[17:14:08.070 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[17:14:24.104 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[17:14:52.857 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[17:15:23.288 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[21:33:38.492 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[21:33:39.268 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[21:33:49.589 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[21:33:59.543 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(dark)
+[21:47:49.407 INFO] Paused: detaching panes and restoring target opacity.
+[21:48:06.888 INFO] Resumed: attaching panes.
+[21:48:06.900 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[21:48:06.918 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[21:48:22.347 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[21:48:25.284 INFO] Theme switched for QQ.exe -> dark
+[21:48:49.790 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(dark)
+[21:49:10.816 INFO] Theme switched for QQ.exe -> light
+[21:49:12.049 INFO] Theme switched for explorer.exe -> light
+[21:49:28.035 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(light)
+[21:49:29.106 INFO] Theme switched for ApplicationFrameHost.exe -> dark
+[21:49:44.538 INFO] Theme switched for QQ.exe -> dark
+[21:49:45.811 INFO] Theme switched for explorer.exe -> dark
+[21:49:54.539 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[21:57:27.040 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(dark)
+[21:58:05.926 INFO] Detected config.yaml change; reloading.
+[21:58:05.926 WARN] Config: Line 25: unknown keying key 'light_clear'
+[21:58:05.926 WARN] Config: Line 50: unknown wallpaper key 'light_clear_base_color'
+[21:58:05.927 WARN] Config: Line 51: unknown wallpaper key 'light_clear_base_mix'
+[21:58:05.927 WARN] Config: Line 61: unknown default.focused key 'light_clear_bg_opacity'
+[21:58:05.927 WARN] Config: Line 72: unknown default.unfocused key 'light_clear_bg_opacity'
+[21:58:05.948 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[21:58:05.963 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[21:58:05.973 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[21:59:38.982 INFO] Theme switched for Antigravity.exe -> dark
+[21:59:42.985 INFO] Theme switched for Antigravity.exe -> light
+[22:00:02.799 INFO] Starting TranslucentWindowsNew (Hybrid GPU Pane Engine, elevated=false).
+[22:00:02.988 INFO] Live wallpaper captured: host=0x657636 class=WPEVideoWallpaper method=BitBlt
+[22:00:03.025 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:03.040 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:03.052 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:05.054 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:05.069 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:05.079 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:05.625 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:05.641 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:05.653 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:05.773 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:05.791 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:05.801 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:05.920 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:05.935 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:05.946 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:06.129 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:06.143 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:06.152 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:06.404 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:06.418 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:06.429 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:06.733 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:06.746 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:06.757 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:06.966 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:06.980 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:06.994 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:07.113 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:07.126 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:07.136 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:09.324 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:00:09.339 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:00:09.350 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:02:17.116 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(light)
+[22:02:30.109 INFO] Theme switched for ApplicationFrameHost.exe -> dark
+[22:02:50.615 INFO] Theme switched for Antigravity.exe -> dark
+[22:03:07.679 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:03:07.682 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:03:11.761 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:03:11.764 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:03:13.759 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:03:38.554 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:03:38.557 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:03:50.414 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:03:50.417 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:03:58.466 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:03:58.470 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:03:59.701 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:03:59.704 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:04:05.699 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(light)
+[22:04:26.873 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:04:26.877 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:04:30.071 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:04:30.074 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:04:38.161 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:04:38.164 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:04:38.947 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:04:38.950 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:04:39.994 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:04:39.999 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:04:40.995 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(dark)
+[22:04:50.100 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:04:50.104 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:04:58.324 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:05:16.939 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[22:06:41.603 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(dark)
+[22:12:17.025 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:12:42.859 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:13:15.133 INFO] Detected config.yaml change; reloading.
+[22:13:15.134 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:13:15.134 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:13:15.147 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:13:15.153 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:13:15.159 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(dark)
+[22:13:15.163 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[22:14:36.482 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:14:36.482 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:14:36.491 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:14:36.494 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:14:36.497 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:14:38.744 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(light)
+[22:14:51.992 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:14:51.992 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:14:52.000 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:14:52.003 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:14:52.007 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:07.924 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:07.924 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:07.932 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:07.936 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:07.939 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:15.480 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:15.481 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:15.489 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:15.492 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:15.496 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:18.469 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:18.469 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:18.478 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:18.481 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:18.484 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:20.631 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:20.631 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:20.640 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:20.643 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:20.645 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:22.947 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:22.947 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:22.955 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:22.959 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:22.962 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:32.154 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:32.155 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:32.163 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:32.167 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:32.170 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:37.661 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:37.661 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:37.671 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:37.674 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:37.677 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:40.569 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:40.569 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:40.578 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:40.581 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:40.583 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:43.357 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:43.357 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:43.364 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:43.367 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:43.370 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:46.427 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:46.427 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:46.435 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:46.437 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:46.440 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:54.095 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:54.095 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:54.104 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:54.106 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:54.110 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:15:56.005 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:15:56.005 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:15:56.014 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:15:56.017 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:15:56.021 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:03.384 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:03.385 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:03.399 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:03.402 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:03.406 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:09.511 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:09.511 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:09.519 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:09.522 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:09.524 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:11.984 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:11.984 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:11.992 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:11.995 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:12.000 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:13.810 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:13.811 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:13.819 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:13.822 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:13.827 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:16.218 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:16.219 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:16.228 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:16.230 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:16.233 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:19.550 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:19.550 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:19.558 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:19.560 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:19.563 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:21.909 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:21.909 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:21.917 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:21.920 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:21.924 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:24.237 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:24.238 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:24.244 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:24.247 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:24.250 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:27.469 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:27.470 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:27.477 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:27.480 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:27.483 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:29.250 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:29.250 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:29.258 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:29.262 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:29.265 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:31.613 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:31.613 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:31.622 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:31.625 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:31.627 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:34.402 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:34.402 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:34.410 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:34.412 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:34.415 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:38.301 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:38.301 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:38.309 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:38.312 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:38.316 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:41.536 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:41.536 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:41.544 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:41.547 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:41.551 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:43.057 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:43.057 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:43.066 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:43.070 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:43.073 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:16:45.852 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:45.852 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:45.862 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:16:45.865 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(dark)
+[22:16:45.868 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[22:16:46.787 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:16:46.787 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:16:46.797 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:16:46.801 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:16:46.803 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:03.495 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:03.496 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:03.503 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:03.506 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:03.509 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:11.614 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:11.615 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:11.622 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:11.628 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:11.632 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:14.667 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:14.667 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:14.675 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:14.679 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:14.682 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:32.180 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(light)
+[22:17:36.462 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:36.463 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:36.471 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:36.474 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:36.477 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:36.766 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:36.766 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:36.776 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:36.780 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:36.783 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:37.153 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:37.153 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:37.161 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:37.164 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:37.167 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:37.347 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:37.348 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:37.356 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:37.359 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:37.362 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:37.513 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:37.513 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:37.522 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:37.524 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:37.527 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:37.704 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:37.704 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:37.711 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:37.714 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:37.718 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:37.882 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:37.882 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:37.890 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:37.893 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:37.896 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:38.076 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:38.076 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:38.084 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:38.087 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:38.090 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:38.382 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:38.382 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:38.389 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:38.393 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:38.395 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:38.594 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:38.595 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:38.602 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:38.605 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:38.609 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:38.769 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:38.769 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:38.776 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:38.779 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:38.783 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:38.938 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:38.939 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:38.947 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(light)
+[22:17:38.950 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(light)
+[22:17:38.953 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(light)
+[22:17:42.447 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(light)
+[22:17:45.067 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:45.068 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:45.077 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(dark)
+[22:17:45.080 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(dark)
+[22:17:45.083 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:17:45.086 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[22:17:46.606 WARN] Config: Line 44: unknown wallpaper key 'dark_brightness'
+[22:17:46.606 WARN] Config: Line 45: unknown wallpaper key 'light_brightness'
+[22:17:46.616 INFO] Attached ApplicationFrameHost.exe [ApplicationFrameWindow] mode=dwm_shared(dark)
+[22:17:46.619 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(dark)
+[22:17:46.622 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:17:46.625 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[22:29:34.371 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:29:52.537 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[22:29:56.445 INFO] Attached QQ.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:30:14.017 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:30:31.039 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:32:23.887 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[22:33:55.371 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:34:27.968 INFO] Attached Trae CN.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:34:28.292 INFO] Attached Trae CN.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:34:37.122 INFO] Attached Antigravity.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:37:20.119 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(dark)
+[22:40:05.523 INFO] Attached explorer.exe [CabinetWClass] mode=dwm_shared(dark)
+[22:41:10.433 INFO] Attached Trae CN.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:41:10.681 INFO] Attached Trae CN.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:41:39.309 INFO] Attached Trae CN.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:41:39.542 INFO] Attached Trae CN.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:43:21.003 INFO] Attached ProcessHacker.exe [ProcessHacker] mode=dwm_shared(dark)
+[22:43:43.532 INFO] Attached Trae CN.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:43:43.858 INFO] Attached Trae CN.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:43:48.064 INFO] Attached Trae CN.exe [#32770] mode=dwm_shared(dark)
+[22:45:46.820 INFO] Attached Trae CN.exe [#32770] mode=dwm_shared(dark)
+[22:45:54.968 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:46:03.498 INFO] Attached msedge.exe [Chrome_WidgetWin_1] mode=dwm_shared(dark)
+[22:46:20.371 INFO] Attached clash-verge.exe [Tauri Window] mode=dwm_shared(dark)

@@ -1,0 +1,18 @@
+/* Native zero-pane translucent surface preset for Electron / VS Code Custom CSS */
+.monaco-workbench,
+.monaco-workbench .part.editor > .content,
+.monaco-workbench .part.sidebar,
+.monaco-workbench .part.activitybar,
+.monaco-workbench .part.panel,
+.monaco-workbench .part.titlebar,
+.monaco-workbench .part.statusbar,
+.monaco-editor,
+.monaco-editor-background,
+.monaco-editor .margin {
+  background-color: rgba(16, 22, 34, 0.58) !important;
+}
+
+.monaco-list .monaco-list-row.selected,
+.monaco-list .monaco-list-row.focused {
+  background-color: rgba(0, 122, 204, 0.34) !important;
+}

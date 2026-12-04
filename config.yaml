@@ -1,0 +1,136 @@
+# TranslucentWindowsNew — 混合 GPU 垫片毛玻璃配置
+# 修改保存后约 1 秒自动热重载。
+# 紧急热键:
+#   Ctrl + Alt + Shift + P : 暂停并彻底还原所有窗口 / 恢复
+#   Ctrl + Alt + Shift + Q : 退出并彻底还原所有窗口
+
+settings:
+  poll_interval_ms: 250
+  frame_interval_ms: 16
+  min_width: 120
+  min_height: 80
+  apply_to_dialogs: true
+  ignore_fullscreen: true
+  start_paused: false
+  debug_log: false
+
+glass:
+  version: 2
+  mode: hybrid
+  corner_radius_dip: 8.0
+  edge_bleed: 0
+
+keying:
+  theme: dark
+  light_clear: true
+  dark_low: 0.16
+  dark_high: 0.28
+  light_low: 0.78
+  light_high: 0.98
+  light_median_threshold: 0.55
+  focused_bg_opacity: 0.18
+  focused_light_bg_opacity: 0.68
+  focused_text_opacity: 1.00
+  unfocused_bg_opacity: 0.14
+  unfocused_light_bg_opacity: 0.64
+  unfocused_text_opacity: 0.96
+
+wallpaper:
+  source: auto
+  file: ""
+  live_fps: 30
+  blur_radius: 16
+  saturation: 1.56
+  brightness: 0.91
+  dark_max_luma: 0.30
+  dark_base_color: "#1E232E"
+  dark_base_mix: 0.35
+  light_base_color: "#1E232E"
+  light_base_mix: 0.35
+  light_clear_base_color: "#F2F6FB"
+  light_clear_base_mix: 0.45
+
+default:
+  focused:
+    glass_color: "#0A1020"
+    light_glass_color: "#0A1020"
+    tint_opacity: 0.14
+    sheen_alpha: 0
+    bg_opacity: 0.18
+    light_bg_opacity: 0.68
+    light_clear_bg_opacity: 0.05
+    text_opacity: 1.00
+    behind_opacity: 172
+    light_behind_opacity: 172
+  unfocused:
+    glass_color: "#0A1020"
+    light_glass_color: "#0A1020"
+    tint_opacity: 0.20
+    sheen_alpha: 0
+    bg_opacity: 0.14
+    light_bg_opacity: 0.64
+    light_clear_bg_opacity: 0.01
+    text_opacity: 0.96
+    behind_opacity: 163
+    light_behind_opacity: 163
+
+ignore:
+  classes:
+    - Progman
+    - WorkerW
+    - Shell_TrayWnd
+    - Shell_SecondaryTrayWnd
+    - NotifyIconOverflowWindow
+    - TaskListThumbnailWnd
+    - ForegroundStaging
+    - Windows.UI.Core.CoreWindow
+    - Xaml_WindowedPopupClass
+    - SysShadow
+    - tooltips_class32
+    - EdgeUiInputTopWndClass
+    - MultitaskingViewFrame
+    - "#32768"
+    - TWNew_GlassPane
+    - TWNew_SettingsUI
+    - TWNew_Installer
+    - Microsoft.UI.Content.PopupWindowSiteBridge
+    - XamlExplorerHostIslandWindow
+    - DropShadow
+    - CMenuWnd
+    - TrayMenuWnd
+    - Qt51514QWindowPopupSaveBits
+    - Qt51514QWindowPopupDropShadowSaveBits
+    - Qt51514QWindowToolSaveBits
+  processes:
+    - TranslucentWindowsNew.exe
+    - TranslucentWindowsNew-Setup.exe
+    - Uninstall.exe
+    - TranslucentWindows.exe
+    - SearchHost.exe
+    - StartMenuExperienceHost.exe
+    - ShellExperienceHost.exe
+    - LockApp.exe
+    - TextInputHost.exe
+    - ScreenClippingHost.exe
+    - SnippingTool.exe
+    - NVIDIA Overlay.exe
+
+applications:
+  - name: "Process Hacker / System Informer (需管理员启动本工具)"
+    enabled: true
+    processes:
+      - ProcessHacker.exe
+      - SystemInformer.exe
+    mode: hybrid
+  - name: "Antigravity / Windows Terminal (跟随主题方案，深浅模式均支持毛玻璃)"
+    enabled: true
+    processes:
+      - Antigravity.exe
+      - WindowsTerminal.exe
+    mode: hybrid
+  - name: "微信 Weixin (毛玻璃效果，无文字发灰)"
+    enabled: true
+    processes:
+      - Weixin.exe
+      - WeChat.exe
+    mode: hybrid
